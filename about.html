@@ -1,25 +1,271 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-<title>About Girlies Grab & Go</title>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>About Us | Girlies Grab & Go</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:#FFF9FB;
+color:#222;
+line-height:1.8;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:25px;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+nav a{
+text-decoration:none;
+color:#222;
+font-weight:600;
+}
+
+.hero{
+padding:100px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-family:'Cormorant Garamond',serif;
+font-size:70px;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:800px;
+margin:auto;
+font-size:20px;
+color:#666;
+}
+
+.banner{
+width:100%;
+max-width:1100px;
+margin-top:50px;
+border-radius:30px;
+box-shadow:0 20px 50px rgba(0,0,0,0.12);
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:0 20px;
+}
+
+.card{
+background:white;
+padding:60px;
+border-radius:30px;
+margin-bottom:40px;
+box-shadow:0 10px 30px rgba(0,0,0,0.05);
+}
+
+h2{
+font-family:'Cormorant Garamond',serif;
+font-size:48px;
+margin-bottom:25px;
+color:#C9A96E;
+}
+
+p{
+font-size:18px;
+}
+
+.identity{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.identity-card{
+background:#FFF5F8;
+padding:35px;
+border-radius:25px;
+}
+
+.identity-card h3{
+font-family:'Cormorant Garamond',serif;
+font-size:32px;
+margin-bottom:15px;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:40px;
+margin-top:80px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:48px;
+}
+
+.card{
+padding:35px;
+}
+
+}
+
+</style>
+
 </head>
+
 <body>
 
-<h1>About Girlies Grab & Go</h1>
+<nav>
 
-<img src="banner.png" width="100%">
+<a href="index.html">Home</a>
+
+<a href="about.html">About</a>
+
+<a href="gallery.html">Gallery</a>
+
+<a href="contact.html">Contact</a>
+
+</nav>
+
+<section class="hero">
+
+<h1>
+About Girlies Grab & Go
+</h1>
 
 <p>
-Girlies Grab & Go brings premium beauty and convenience products to workplaces, events and modern venues.
+A premium beauty vending brand built around convenience,
+self-care and creating exceptional customer experiences.
 </p>
 
-<p>
-Our mission is to make everyday essentials accessible through stylish and carefully curated vending experiences.
-</p>
+<img src="banner.png"
+class="banner"
+alt="Girlies Grab & Go">
+
+</section>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Our Mission</h2>
 
 <p>
-<a href="index.html">Back Home</a>
+
+To provide convenient access to premium beauty and haircare essentials through stylish, beauty-led vending machines placed in trusted locations.
+
+<br><br>
+
+Our goal is to create lasting customer relationships through a connected online store that allows customers to repurchase their favourite products, discover wider beauty collections and continue engaging with the Girlies Grab & Go brand beyond the vending machine experience.
+
 </p>
+
+</div>
+
+<div class="card">
+
+<h2>Our Vision</h2>
+
+<p>
+
+To build a recognised UK beauty vending and lifestyle brand that begins in salons and beauty spaces, expands into other high-footfall environments and develops into a multi-channel business.
+
+<br><br>
+
+We see our vending machines as more than a retail channel. They introduce customers to the brand, while our future digital platform allows us to continue serving customers through online beauty sales, product discovery and repeat purchases at scale.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Our Brand Identity</h2>
+
+<p>
+
+The Girlies Grab & Go brand is built around beauty, convenience and self-care culture. We aim to create a premium but approachable experience that feels modern, feminine and elegant across every customer touchpoint.
+
+</p>
+
+<div class="identity">
+
+<div class="identity-card">
+
+<h3>Beauty</h3>
+
+<p>
+Supporting confidence, self-care and everyday beauty needs.
+</p>
+
+</div>
+
+<div class="identity-card">
+
+<h3>Convenience</h3>
+
+<p>
+Providing access to products exactly when customers need them.
+</p>
+
+</div>
+
+<div class="identity-card">
+
+<h3>Elegance</h3>
+
+<p>
+A feminine, premium and modern aesthetic throughout the brand.
+</p>
+
+</div>
+
+<div class="identity-card">
+
+<h3>Connection</h3>
+
+<p>
+Creating one seamless journey across vending, online shopping and social engagement.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+© Girlies Grab & Go
+
+</footer>
 
 </body>
+
 </html>
