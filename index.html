@@ -2,43 +2,292 @@
 <html lang="en">
 
 <head>
+
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
 
 <title>Girlies Grab & Go</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:#fff9fb;
+color:#222;
+line-height:1.6;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:25px;
+background:white;
+position:sticky;
+top:0;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+z-index:1000;
+}
+
+nav a{
+text-decoration:none;
+color:#222;
+font-weight:600;
+}
+
+.hero{
+padding:80px 20px;
+text-align:center;
+}
+
+.logo{
+width:180px;
+margin-bottom:20px;
+}
+
+.hero h1{
+font-size:70px;
+font-family:Georgia,serif;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+max-width:700px;
+margin:auto;
+color:#666;
+}
+
+.cta{
+display:inline-block;
+margin-top:30px;
+padding:18px 40px;
+background:black;
+color:white;
+text-decoration:none;
+border-radius:50px;
+}
+
+.banner{
+width:100%;
+max-width:1100px;
+margin-top:60px;
+border-radius:30px;
+box-shadow:0 20px 50px rgba(0,0,0,0.15);
+}
+
+.section{
+padding:120px 20px;
+max-width:1200px;
+margin:auto;
+}
+
+.section h2{
+font-size:50px;
+font-family:Georgia,serif;
+text-align:center;
+margin-bottom:50px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:25px;
+box-shadow:0 10px 20px rgba(0,0,0,0.05);
+}
+
+.gallery{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.gallery img{
+width:100%;
+border-radius:25px;
+}
+
+.contact{
+background:white;
+padding:80px;
+border-radius:30px;
+}
+
+input,
+textarea{
+width:100%;
+padding:15px;
+margin-bottom:15px;
+border-radius:15px;
+border:1px solid #ddd;
+}
+
+button{
+width:100%;
+padding:18px;
+background:black;
+color:white;
+border:none;
+border-radius:15px;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:40px;
+margin-top:80px;
+}
+
+</style>
 
 </head>
 
 <body>
 
-<nav style="padding:20px;text-align:center;background:#fff7fa;">
+<nav>
 
-<a href="index.html">Home</a> |
+<a href="#about">About</a>
 
-<a href="about.html">About</a> |
+<a href="#services">Services</a>
 
-<a href="services.html">Services</a> |
+<a href="#gallery">Gallery</a>
 
-<a href="gallery.html">Gallery</a> |
-
-<a href="contact.html">Contact</a>
+<a href="#contact">Contact</a>
 
 </nav>
 
-<div style="text-align:center;padding:50px;">
+<section class="hero">
 
-<img src="Ggg.png" width="250">
+<img src="Ggg.png"
+class="logo">
 
-<h1>Girlies Grab & Go</h1>
+<h1>
+Girlies Grab & Go
+</h1>
 
 <p>
-Luxury beauty, wellness and convenience vending solutions.
+Luxury beauty and convenience vending
+solutions designed for premium locations,
+modern workplaces and events.
 </p>
 
-<img src="banner.png" width="80%">
+<a href="#contact"
+class="cta">
+Request A Machine
+</a>
+
+<br>
+
+<img src="banner.png"
+class="banner">
+
+</section>
+
+<section
+id="about"
+class="section">
+
+<h2>
+Luxury Meets Convenience
+</h2>
+
+<p style="text-align:center; max-width:800px; margin:auto;">
+
+Girlies Grab & Go provides stylish,
+fully managed vending experiences
+designed to elevate modern environments.
+From offices and apartment developments
+to events and hospitality spaces.
+
+</p>
+
+</section>
+
+<section
+id="services"
+class="section">
+
+<h2>
+Our Services
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>
+Beauty Essentials
+</h3>
+
+<p>
+Premium products available 24/7.
+</p>
 
 </div>
 
-</body>
+<div class="card">
 
-</html>
+<h3>
+Corporate Locations
+</h3>
+
+<p>
+Convenient services for staff and visitors.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+Residential Spaces
+</h3>
+
+<p>
+Luxury vending amenities for residents.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+Events
+</h3>
+
+<p>
+Unique experiences for exhibitions and launches.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section
+id="gallery"
+class="section">
+
+<h2>
+Meet The Machine
+</h2>
+
+<div class
